@@ -1,0 +1,17 @@
+__pycache__/
+*.pyc
+
+build/
+dist/
+
+okmess_server/node_modules/
+okmess_server/.env
+okmess_server/cert.pfx
+okmess_server/database/
+okmess_server/logs/
+okmess_server/uploads/
+okmess_server/avatars/
+okmess_server/group_avatars/
+
+.DS_Store
+Thumbs.db
