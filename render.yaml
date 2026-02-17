@@ -1,0 +1,18 @@
+services:
+  - type: web
+    name: okmess-server
+    runtime: node
+    plan: free
+    buildCommand: cd okmess_server && npm ci --omit=dev
+    startCommand: cd okmess_server && node server.js
+    healthCheckPath: /api/ping
+    autoDeploy: true
+    envVars:
+      - key: NODE_ENV
+        value: production
+      - key: OKMESS_HOST
+        value: 0.0.0.0
+      - key: OKMESS_HTTPS
+        value: "0"
+      - key: OKMESS_JWT_SECRET
+        generateValue: true
